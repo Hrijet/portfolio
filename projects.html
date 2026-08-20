@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050505" />
+    <title>Selected Work — Hrijet Nixon</title>
+    <meta
+      name="description"
+      content="Selected work by Hrijet Nixon focused on cloud, infrastructure, automation, and systems delivery."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/story.css" />
+  </head>
+  <body class="projects-page">
+    <div class="custom-cursor" aria-hidden="true">
+      <span class="cursor-dot"></span>
+      <span class="cursor-ring"></span>
+    </div>
+
+    <a class="skip-link" href="#work">Skip to work</a>
+
+    <header class="topbar">
+      <a href="index.html" class="brand-name">HRIJET NIXON</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+      </nav>
+    </header>
+
+    <div class="stage" aria-hidden="true">
+      <img
+        class="reel"
+        src="assets/frames/frame-250.jpg"
+        alt=""
+        width="1920"
+        height="1080"
+      />
+      <div class="vignette"></div>
+    </div>
+
+    <main id="work" class="projects-wrap">
+      <section class="project-intro">
+        <p class="section-kicker">SELECTED WORK</p>
+        <h1>Projects</h1>
+        <p>
+          Focused on cloud systems, automation, and software that is reliable in
+          real production environments.
+        </p>
+      </section>
+
+      <div class="work-filters" role="group" aria-label="Filter projects by tag">
+        <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
+          All
+        </button>
+        <button type="button" class="filter-chip" data-filter="aws" aria-pressed="false">AWS</button>
+        <button type="button" class="filter-chip" data-filter="cicd" aria-pressed="false">CI/CD</button>
+        <button type="button" class="filter-chip" data-filter="frontend" aria-pressed="false">
+          Frontend
+        </button>
+        <button type="button" class="filter-chip" data-filter="automation" aria-pressed="false">
+          Automation
+        </button>
+      </div>
+      <p class="filter-status" data-filter-status aria-live="polite"></p>
+
+      <div class="work-list">
+        <article class="work-card" data-tags="aws automation">
+          <small>01 · Cloud Infrastructure</small>
+          <h2>AWS Deployment Lab</h2>
+          <p>
+            Repeatable infrastructure patterns built around scalable deployment,
+            operational clarity, and resilient cloud design.
+          </p>
+          <div class="project-tags">
+            <span>AWS</span>
+            <span>IaC</span>
+            <span>Monitoring</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="cicd automation">
+          <small>02 · Automation</small>
+          <h2>DevOps Workflow</h2>
+          <p>
+            CI/CD systems and automated delivery pipelines that minimize manual
+            overlap while improving reliability and throughput.
+          </p>
+          <div class="project-tags">
+            <span>CI/CD</span>
+            <span>Automation</span>
+            <span>Delivery</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="frontend">
+          <small>03 · Frontend</small>
+          <h2>Portfolio Identity</h2>
+          <p>
+            A cinematic personal portfolio focused on editorial typography,
+            depth, motion, and a refined digital presentation.
+          </p>
+          <div class="project-tags">
+            <span>Frontend</span>
+            <span>UX</span>
+            <span>Design</span>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <script src="js/story.js"></script>
+  </body>
+</html>
